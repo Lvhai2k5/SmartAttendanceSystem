@@ -1,0 +1,151 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* BODY */
+body {
+    background: linear-gradient(135deg, #f0f4ff, #e6f7f1);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 1.5px;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    margin-top: 12px;
+}
+
+nav a {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    padding: 6px 0;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    text-shadow: 0 0 8px rgba(255,255,255,0.9);
+}
+
+nav a.active {
+    text-shadow: 0 0 10px rgba(255,255,255,1);
+}
+
+
+/* ================= MAIN ================= */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* CARD GIỚI THIỆU */
+.main-card {
+    background-color: #fafeda;
+    padding: 30px 35px 25px;
+    border-radius: 12px;
+    width: 65%;
+    max-width: 800px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.main-card h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #8080ff;
+}
+/* ================= icon ================= */
+.main-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.intro-text {
+    margin: 15px 0 30px;
+    font-size: 17px;
+    color: #444;
+}
+
+/* ICON LIST */
+.intro-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: 600;
+    color: #333;
+}
+
+.icon-item i {
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: #4facfe;
+}
+
+/* CARD GIỚI THIỆU */
+.auth-container {
+    background-color: #fafeda;
+    padding: 30px 35px 25px;
+    border-radius: 12px;
+    width: 65%;
+    max-width: 800px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.main-card h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #8080ff;
+}
+/* ================= icon ================= */
+.main-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #fad0fb;
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.08);
+}

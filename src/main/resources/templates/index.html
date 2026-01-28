@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div th:replace="~{fragments/header :: header}"></div>
+
+<main>
+    <div class="main-card">
+        <h2>Simple - Smart - Accurate</h2>
+
+        <p class="intro-text">
+            Smart Attendance System is a modern solution that helps organizations
+            manage employee attendance efficiently, accurately and in real time.
+        </p>
+
+        <div class="intro-icons">
+            <div class="icon-item">
+                <i class="fa-solid fa-clock"></i>
+                <span>Fast Check-in</span>
+            </div>
+
+            <div class="icon-item">
+                <i class="fa-solid fa-brain"></i>
+                <span>Smart Monitoring</span>
+            </div>
+
+            <div class="icon-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>High Accuracy</span>
+            </div>
+        </div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+
+</body>
+</html>

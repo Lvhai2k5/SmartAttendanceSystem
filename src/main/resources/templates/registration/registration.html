@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign in</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div th:replace="~{fragments/header :: header}"></div>
+
+<main>
+    <div class="auth-container">
+    
+    	<div class="auth-card">
+    		<h2>Registration</h2>
+    		<p class="subtitle">
+    		👋 Fill out all information to become a member of the company 👋
+    		</p>
+    	</div>
+    	
+    	<form th:action="@{/signup}" method="post">
+    		<div class="input-group">
+    		<i class="fa-solid fa-user"></i>
+    		<input type="text" name="Fullname" placeholder="Fullname" required>
+    		</div>
+    		
+    		<div class="input-group">
+    		<i class="fa-solid fa-calendar-days"></i>
+    		<input type="text" name="DateOfBirth" placeholder="Date Of Birth" required>
+    		</div>
+    		
+    		<div class="input-group">
+    		<i class="fa-solid fa-envelope"></i>
+    		<input type="text" name="Email" placeholder="Email" required>
+    		</div>
+    		
+    		<button type="submit" class="btn primary">
+    			Sign Up
+    		</button>
+    		
+    	</form>
+    	
+    </div>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+
+</body>
+</html>
